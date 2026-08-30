@@ -1,11 +1,4 @@
-import { urlToName } from "@/utils/url"
-import {
-  LinkIcon,
-  MapPinIcon,
-  MarsIcon,
-  NonBinaryIcon,
-  VenusIcon,
-} from "lucide-react"
+import { MapPinIcon, MarsIcon, NonBinaryIcon, VenusIcon } from "lucide-react"
 
 import { USER } from "@/features/portfolio/data/user"
 import type { User } from "@/features/portfolio/types/user"
@@ -59,20 +52,6 @@ export function Overview() {
         <PhoneItem phoneNumberB64={USER.phoneNumberB64} />
 
         <EmailItem emailB64={USER.emailB64} />
-
-        <IntroItem>
-          <IntroItemIcon>
-            <LinkIcon />
-          </IntroItemIcon>
-          <IntroItemContent>
-            <IntroItemLink
-              href={USER.website}
-              aria-label={`Personal website: ${urlToName(USER.website)}`}
-            >
-              {urlToName(USER.website)}
-            </IntroItemLink>
-          </IntroItemContent>
-        </IntroItem>
 
         <IntroItem>
           <IntroItemIcon>{getGenderIcon(USER.gender)}</IntroItemIcon>

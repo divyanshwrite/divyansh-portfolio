@@ -1,4 +1,4 @@
-import { CodeXmlIcon, ShieldCheckIcon, SmartphoneIcon } from "lucide-react"
+import { CodeXmlIcon, ShieldCheckIcon } from "lucide-react"
 
 import type { Experience } from "@/features/portfolio/types/experiences"
 
@@ -20,8 +20,9 @@ export const EXPERIENCES: Experience[] = [
         employmentType: "Full-time",
         icon: <ShieldCheckIcon />,
         description: `- Monitor and investigate security alerts across Seceon and ArcSight, working through logs to separate real incidents from noise and logging findings in the ITSM tool.
-- Built a Shuffle automation that raises low-severity incidents directly from SIEM alerts, removing a manual triage step analysts previously did by hand.
-- Produce daily and weekly reporting covering Active Directory activity, ArcSight Logger, and open incidents.`,
+- Built automation workflows in Shuffle (SOAR) that consume SIEM alert payloads via API and auto-create and enrich incidents in the ITSM system, removing manual ticket creation for low-severity alerts.
+- Automated daily and weekly reporting pipelines (Active Directory activity, log data) that were previously compiled by hand.
+- Worked across ArcSight, Seceon, and ITSM tooling — JSON payloads, webhooks, and REST integrations between systems.`,
         skills: [
           "ArcSight ESM",
           "ArcSight Logger",
@@ -39,42 +40,6 @@ export const EXPERIENCES: Experience[] = [
     isCurrentEmployer: true,
   },
   {
-    id: "jobyaan",
-    companyName: "JobYaan",
-    companyWebsite: "https://jobyaan.com",
-    location: "Bengaluru, India",
-    locationType: "Remote",
-    positions: [
-      {
-        id: "1",
-        title: "Frontend Developer",
-        employmentPeriod: {
-          start: "12.2025",
-          end: "05.2026",
-        },
-        employmentType: "Internship",
-        icon: <SmartphoneIcon />,
-        description: `- Built a blue-collar job marketplace in React Native and Expo, targeting workers across Bengaluru.
-- Architected the EAS managed build pipeline, seven-phase Firebase Analytics, deep linking, and OTA updates.
-- Integrated Razorpay payments, FCM notifications, and SMS OTP retrieval.
-- Improved core UI/UX and performance across search, dashboards, and responsiveness.
-- Worked directly with the CEO on workflows, data restructuring, and the overall product experience.
-- The app reached 100+ downloads in its first week.`,
-        skills: [
-          "React Native",
-          "Expo",
-          "EAS Build",
-          "Firebase Analytics",
-          "FCM",
-          "Razorpay",
-          "Deep Linking",
-          "OTA Updates",
-          "UI/UX",
-        ],
-      },
-    ],
-  },
-  {
     id: "artixio",
     companyName: "ArtiXio",
     companyWebsite: "https://www.artixio.com",
@@ -85,7 +50,7 @@ export const EXPERIENCES: Experience[] = [
         title: "Software Development Engineer",
         employmentPeriod: {
           start: "07.2025",
-          end: "12.2025",
+          end: "02.2026",
         },
         employmentType: "Internship",
         icon: <CodeXmlIcon />,
